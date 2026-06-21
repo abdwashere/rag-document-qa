@@ -1,0 +1,9 @@
+venv/
+vector_store/
+documents/
+__pycache__/
+*.pyc
+monitoring/qa_logs.json
+monitoring/qa_cache.json
+monitoring/eval_results.json
+.vscode/
